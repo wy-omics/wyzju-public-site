@@ -2701,5 +2701,42 @@
     ],
     "is_corresponding": true,
     "is_co_first": false
+  },
+  {
+    "id": "7fd46b6f-f079-4d91-957c-baa2f2ae2883",
+    "title": "Endophytic Pseudomonas drives citrus peel aroma remodelling through aldehyde-to-alcohol conversion",
+    "date": "2026-11-17",
+    "featured": false,
+    "public_summary": null,
+    "authors": [
+      "Yang Han",
+      "Wu Manxi",
+      "Huang Xinlin",
+      "Cao Hujing",
+      "Liang Miao",
+      "Cao Jinping",
+      "Sun Chongde",
+      "Wang Yue"
+    ],
+    "journal": "Nature Communications",
+    "doi": "10.1038/s41467-026-80456-1",
+    "volume": null,
+    "issue": null,
+    "pages": null,
+    "author_role": "corresponding",
+    "is_highly_cited": false,
+    "pdf_url": "https://github.com/wy-omics/academic_file/blob/main/first%20or%20corresponding%20author/2026%20%5BNC%5D%20Endophytic%20Pseudomonas%20drives%20citrus%20peel%20aroma%20remodelling%20through%20aldehyde-to-alcohol%20conversion.pdf",
+    "jif": null,
+    "if5": null,
+    "corresponding_authors": [
+      "Sun Chongde",
+      "Wang Yue"
+    ],
+    "co_first_authors": [
+      "Yang Han",
+      "Wu Manxi"
+    ],
+    "is_corresponding": true,
+    "is_co_first": false
   }
 ]
