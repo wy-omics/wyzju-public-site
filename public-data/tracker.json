@@ -16,7 +16,8 @@
     "target_patents": 1,
     "papers": [
       {"paper_id": "4669614d-cd58-444a-8d8a-8bfae767121e", "status": "已发表", "fund_marked": true, "fund_order": 2},
-      {"paper_id": "c4d1c2f9-1f6d-4563-8e27-437094984cd6", "status": "已发表", "fund_marked": true, "fund_order": 1}
+      {"paper_id": "c4d1c2f9-1f6d-4563-8e27-437094984cd6", "status": "已发表", "fund_marked": true, "fund_order": 1},
+      {"paper_id": "7fd46b6f-f079-4d91-957c-baa2f2ae2883", "status": "已发表", "fund_marked": true, "fund_order": 2}
     ],
     "patents": [{"patent_id": "a97fd401-6c0a-401e-b0d2-d0d6884b02be", "status": "已授权"}],
     "students": [],
@@ -37,7 +38,8 @@
     "target_students": 10,
     "papers": [
       {"paper_id": "4669614d-cd58-444a-8d8a-8bfae767121e", "status": "已发表", "fund_marked": true, "fund_order": 7},
-      {"paper_id": "c4d1c2f9-1f6d-4563-8e27-437094984cd6", "status": "已发表", "fund_marked": true, "fund_order": 4}
+      {"paper_id": "c4d1c2f9-1f6d-4563-8e27-437094984cd6", "status": "已发表", "fund_marked": true, "fund_order": 4},
+      {"paper_id": "7fd46b6f-f079-4d91-957c-baa2f2ae2883", "status": "已发表", "fund_marked": true, "fund_order": 4}
     ],
     "patents": [
       {"patent_id": "a97fd401-6c0a-401e-b0d2-d0d6884b02be", "status": "已授权"},
@@ -128,7 +130,8 @@
       {"paper_id": "27dce7f1-fd45-4435-8fa5-0d211f26af40", "status": "已发表", "fund_marked": true, "fund_order": 4, "performance_eligible": false, "performance_note": "第一单位非浙江大学，不计入项目业绩"},
       {"paper_id": "63e91fc5-7ad7-4aa2-8e9e-031f50c0f7d0", "status": "已发表", "fund_marked": true, "fund_order": 4},
       {"paper_id": "51d76b1a-2dd4-4406-ad48-936c1c28f35c", "status": "已发表", "fund_marked": true, "fund_order": 5},
-      {"paper_id": "4669614d-cd58-444a-8d8a-8bfae767121e", "status": "已发表", "fund_marked": true, "fund_order": 5}
+      {"paper_id": "4669614d-cd58-444a-8d8a-8bfae767121e", "status": "已发表", "fund_marked": true, "fund_order": 5},
+      {"paper_id": "7fd46b6f-f079-4d91-957c-baa2f2ae2883", "status": "已发表", "fund_marked": true, "fund_order": 1}
     ],
     "patents": [{"patent_id": "6e146419-939b-4cd5-9a43-274933daf27c", "status": "已授权"}, {"patent_id": "f38b194d-1327-40b6-8bf5-e974731ba6be", "status": "已授权"}],
     "students": [{"name": "廖斌", "type": "博士", "year": "2025.06毕业"}, {"name": "廖震坤", "type": "博士", "year": "2024.12毕业"}, {"name": "李羽佳", "type": "硕士", "year": "2025.06毕业"}, {"name": "胡洪露", "type": "硕士", "year": "2026.06毕业"}],
@@ -183,7 +186,8 @@
     "papers": [
       {"paper_id": "52e66640-5ecf-4999-9190-ff851ab670ff", "status": "已发表", "fund_marked": true, "fund_order": 3},
       {"paper_id": "4669614d-cd58-444a-8d8a-8bfae767121e", "status": "已发表", "fund_marked": true, "fund_order": 4},
-      {"paper_id": "c4d1c2f9-1f6d-4563-8e27-437094984cd6", "status": "已发表", "fund_marked": true, "fund_order": 2}
+      {"paper_id": "c4d1c2f9-1f6d-4563-8e27-437094984cd6", "status": "已发表", "fund_marked": true, "fund_order": 2},
+      {"paper_id": "7fd46b6f-f079-4d91-957c-baa2f2ae2883", "status": "已发表", "fund_marked": true, "fund_order": 3}
     ],
     "patents": [],
     "students": [],
