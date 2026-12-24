@@ -11,6 +11,7 @@ const nav = [
   { href: '/software', label: '软著' },
   { href: '/standards', label: '标准' },
   { href: '/programs', label: '项目' },
+  { href: 'https://cloud-center-tokyo-w9d2.zjuwangyue.chatgpt.site/agents', label: Astro.url.pathname.startsWith('/en') ? 'Research Workspace' : '科研工作台' },
   { href: '/teaching', label: '教学' },
   { href: '/awards', label: '奖励' },
   { href: '/cv', label: '简历' },
@@ -63,6 +64,12 @@ const current = Astro.url.pathname
       color: var(--gray); font-weight: 500;
     }
     nav a.active, nav a:hover { background: var(--blue-light); color: var(--blue) }
+    nav a[target="_blank"] { color: var(--blue); white-space: nowrap }
+    @media (max-width: 760px) {
+      .nav-inner { height: auto; padding: 8px 16px; flex-wrap: wrap; gap: 4px }
+      nav { flex-basis: 100%; flex-wrap: wrap }
+      nav a { flex: 1 0 auto; white-space: nowrap }
+    }
     main { max-width: 1000px; margin: 0 auto; padding: 40px 32px 80px }
     footer {
       text-align: center; padding: 24px; font-size: 13px; color: var(--gray);
@@ -76,7 +83,9 @@ const current = Astro.url.pathname
       <a class="site-name" href="/">wyzju.com</a>
       <nav>
         {nav.map(n => (
-          <a href={n.href} class={current === n.href || (n.href !== '/' && current.startsWith(n.href)) ? 'active' : ''}>
+          <a href={n.href} class={current === n.href || (n.href !== '/' && current.startsWith(n.href)) ? 'active' : ''}
+             target={n.href.startsWith('https://') ? '_blank' : undefined}
+             rel={n.href.startsWith('https://') ? 'noopener noreferrer' : undefined}>
             {n.label}
           </a>
         ))}
